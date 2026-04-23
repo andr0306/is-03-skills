@@ -63,8 +63,10 @@ excalidraw-monorepo/
 
 ## Skills
 
-<!-- Add your Agent Skills here during the workshop -->
+Available Codex-native project skills in `.agents/skills/`:
 
-Available skills in this project:
+- **creating-excalidraw-components** - Use when creating React components, panels, dialogs, toolbar items, or property editors that should follow Excalidraw component conventions.
+- **change-canvas-interactions** - Use when changing pointer or keyboard-driven canvas behavior such as selection, dragging, resizing, element creation, snapping, binding, or render invalidation.
+- **validate-export-serialization** - Use when changing export, import, restore, embedded PNG/SVG metadata, image file references, or serialized `.excalidraw` data behavior.
+- **add-focused-excalidraw-tests** - Use when adding or updating narrow Vitest/React Testing Library coverage for Excalidraw actions, app state, fixtures, regressions, package exports, or component behavior.
 
-- **creating-excalidraw-components** (`.agents/skills/`) — Create React components following Excalidraw's patterns and conventions
